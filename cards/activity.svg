@@ -11,7 +11,7 @@
 </style>
 <rect x="0.5" y="0.5" width="839" height="284" rx="10" fill="#1a1b27" stroke="#2a2b3d"/>
 <text x="25" y="38" class="title">Contributions · last 31 days</text>
-<text x="815" y="38" text-anchor="end" class="muted">777 contributions</text>
+<text x="815" y="38" text-anchor="end" class="muted">779 contributions</text>
 <line x1="60" y1="240.0" x2="815" y2="240.0" stroke="#2a2b3d" stroke-dasharray="3 4"/>
 <text x="48" y="244.0" text-anchor="end" class="muted">0</text>
 <line x1="60" y1="197.5" x2="815" y2="197.5" stroke="#2a2b3d" stroke-dasharray="3 4"/>
@@ -30,8 +30,8 @@
 <text x="689.2" y="262" text-anchor="middle" class="muted">Dec 16</text>
 <text x="815.0" y="262" text-anchor="end" class="muted">Dec 21</text>
 <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d4edd" stop-opacity=".55"/><stop offset="1" stop-color="#9d4edd" stop-opacity="0"/></linearGradient><linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e0245e"/><stop offset=".5" stop-color="#ff4f8b"/><stop offset="1" stop-color="#9d4edd"/></linearGradient></defs>
-<polygon points="60,240 60.0,203.8 85.2,225.0 110.3,233.8 135.5,238.8 160.7,238.8 185.8,233.8 211.0,238.8 236.2,190.0 261.3,196.2 286.5,230.0 311.7,172.5 336.8,73.8 362.0,142.5 387.2,235.0 412.3,240.0 437.5,217.5 462.7,226.2 487.8,240.0 513.0,152.5 538.2,205.0 563.3,70.0 588.5,197.5 613.7,236.2 638.8,217.5 664.0,237.5 689.2,231.2 714.3,213.8 739.5,235.0 764.7,231.2 789.8,230.0 815.0,235.0 815,240" fill="url(#fill)" class="fade"/>
-<polyline points="60.0,203.8 85.2,225.0 110.3,233.8 135.5,238.8 160.7,238.8 185.8,233.8 211.0,238.8 236.2,190.0 261.3,196.2 286.5,230.0 311.7,172.5 336.8,73.8 362.0,142.5 387.2,235.0 412.3,240.0 437.5,217.5 462.7,226.2 487.8,240.0 513.0,152.5 538.2,205.0 563.3,70.0 588.5,197.5 613.7,236.2 638.8,217.5 664.0,237.5 689.2,231.2 714.3,213.8 739.5,235.0 764.7,231.2 789.8,230.0 815.0,235.0" stroke="url(#stroke)" stroke-width="2.5" stroke-linejoin="round" fill="none" class="fade"/>
+<polygon points="60,240 60.0,203.8 85.2,225.0 110.3,233.8 135.5,238.8 160.7,238.8 185.8,233.8 211.0,238.8 236.2,190.0 261.3,196.2 286.5,230.0 311.7,172.5 336.8,73.8 362.0,142.5 387.2,235.0 412.3,240.0 437.5,217.5 462.7,226.2 487.8,240.0 513.0,152.5 538.2,205.0 563.3,70.0 588.5,197.5 613.7,236.2 638.8,217.5 664.0,237.5 689.2,231.2 714.3,213.8 739.5,235.0 764.7,231.2 789.8,230.0 815.0,232.5 815,240" fill="url(#fill)" class="fade"/>
+<polyline points="60.0,203.8 85.2,225.0 110.3,233.8 135.5,238.8 160.7,238.8 185.8,233.8 211.0,238.8 236.2,190.0 261.3,196.2 286.5,230.0 311.7,172.5 336.8,73.8 362.0,142.5 387.2,235.0 412.3,240.0 437.5,217.5 462.7,226.2 487.8,240.0 513.0,152.5 538.2,205.0 563.3,70.0 588.5,197.5 613.7,236.2 638.8,217.5 664.0,237.5 689.2,231.2 714.3,213.8 739.5,235.0 764.7,231.2 789.8,230.0 815.0,232.5" stroke="url(#stroke)" stroke-width="2.5" stroke-linejoin="round" fill="none" class="fade"/>
 <circle cx="60.0" cy="203.8" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-11-21: 29 contributions</title></circle>
 <circle cx="85.2" cy="225.0" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-11-22: 12 contributions</title></circle>
 <circle cx="110.3" cy="233.8" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-11-23: 5 contributions</title></circle>
@@ -62,5 +62,5 @@
 <circle cx="739.5" cy="235.0" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-12-18: 4 contributions</title></circle>
 <circle cx="764.7" cy="231.2" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-12-19: 7 contributions</title></circle>
 <circle cx="789.8" cy="230.0" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-12-20: 8 contributions</title></circle>
-<circle cx="815.0" cy="235.0" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-12-21: 4 contributions</title></circle>
+<circle cx="815.0" cy="232.5" r="3.5" fill="#1a1b27" stroke="#ff4f8b" stroke-width="2" class="fade"><title>2026-12-21: 6 contributions</title></circle>
 </svg>
